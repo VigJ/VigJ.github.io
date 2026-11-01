@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1793564684.30746 "CV.tex" "CV.pdf" "CV" 1793564684.92901 0
+["pdflatex"] 1793576952.0971 "CV.tex" "CV.pdf" "CV" 1793576952.72925 0
   "/usr/share/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1775415801 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/share/texmf-dist/fonts/enc/dvips/fontawesome5/fa5brands0.enc" 1775415801 2920 d63721872b8c77041b88e51b8f7c291d ""
   "/usr/share/texmf-dist/fonts/enc/dvips/fontawesome5/fa5brands1.enc" 1775415801 2608 3139db8e1f9371a4f87c0715d17fa217 ""
@@ -220,9 +220,9 @@
   "/usr/share/texmf-dist/web2c/texmf.cnf" 1775415801 43569 fd570f2fa160877d211e859f687312ba ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1781112344 5385779 47c0c393a77fd4a098bacfd57d66b88a ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1781111882 2328187 ba13d33e10c7538b188872bbb4b21293 ""
-  "CV.aux" 1793564684.86643 1586 e495f0ab31a3521ddc3d0cb92b6a2629 "pdflatex"
-  "CV.out" 1793564684.86705 1922 fdc3a9b7de7681654bbf105f33b6bca5 "pdflatex"
-  "CV.tex" 1793564682.62066 7704 51c6496f8ed26ecc624abbd963ae00da ""
+  "CV.aux" 1793576952.66424 1586 e495f0ab31a3521ddc3d0cb92b6a2629 "pdflatex"
+  "CV.out" 1793576952.66509 1922 fdc3a9b7de7681654bbf105f33b6bca5 "pdflatex"
+  "CV.tex" 1793576950.60824 7752 6c2638d06e828daeb1ac3909e7dcb3d8 ""
   (generated)
   "CV.aux"
   "CV.log"
