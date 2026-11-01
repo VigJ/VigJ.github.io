@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.6.10)  18 OCT 2026 14:21
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.6.10)  1 NOV 2026 14:24
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -621,11 +621,11 @@ Package geometry Warning: The marginal notes overrun the paper.
 * layoutoffset:(h,v)=(0.0pt,0.0pt)
 * modes: 
 * h-part:(L,W,R)=(36.135pt, 527.57123pt, 50.58878pt)
-* v-part:(T,H,B)=(36.135pt, 729.92744pt, 28.90755pt)
+* v-part:(T,H,B)=(36.135pt, 722.7pt, 36.135pt)
 * \paperwidth=614.295pt
 * \paperheight=794.96999pt
 * \textwidth=527.57123pt
-* \textheight=729.92744pt
+* \textheight=722.7pt
 * \oddsidemargin=-36.135pt
 * \evensidemargin=-36.135pt
 * \topmargin=-73.135pt
@@ -675,6 +675,10 @@ LaTeX Font Info:    Trying to load font information for U+fontawesomebrands0 on 
  (/usr/share/texmf-dist/tex/latex/fontawesome5/ufontawesomebrands0.fd)
 LaTeX Font Info:    Font shape `U/fontawesomebrands0/solid/n' in size <10.95> not available
 (Font)              Font shape `U/fontawesomebrands0/regular/n' tried instead on input line 26.
+LaTeX Font Info:    Trying to load font information for U+fontawesomebrands1 on input line 26.
+ (/usr/share/texmf-dist/tex/latex/fontawesome5/ufontawesomebrands1.fd)
+LaTeX Font Info:    Font shape `U/fontawesomebrands1/solid/n' in size <10.95> not available
+(Font)              Font shape `U/fontawesomebrands1/regular/n' tried instead on input line 26.
 \makecvheadpicturebox=\box71
 \makecvheaddetailswidth=\skip107
 \makecvheadpicturewidth=\skip108
@@ -686,12 +690,7 @@ LaTeX Font Warning: Font shape `T1/cmss/m/n' in size <34> not available
 
 [1
 
-{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc}{/usr/share/texmf-dist/fonts/enc/dvips/fontawesome5/fa5free2.enc}{/usr/share/texmf-dist/fonts/enc/dvips/fontawesome5/fa5free1.enc}{/usr/share/texmf-dist/fonts/enc/dvips/fontawesome5/fa5brands0.enc}]
-Underfull \hbox (badness 10000) in paragraph at lines 77--78
-
- []
-
-[2] [3{/usr/share/texmf-dist/fonts/enc/dvips/fontawesome5/fa5free0.enc}] (./CV.aux)
+{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc}{/usr/share/texmf-dist/fonts/enc/dvips/fontawesome5/fa5free2.enc}{/usr/share/texmf-dist/fonts/enc/dvips/fontawesome5/fa5free1.enc}{/usr/share/texmf-dist/fonts/enc/dvips/fontawesome5/fa5brands0.enc}{/usr/share/texmf-dist/fonts/enc/dvips/fontawesome5/fa5brands1.enc}] [2] [3{/usr/share/texmf-dist/fonts/enc/dvips/fontawesome5/fa5free0.enc}] (./CV.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
@@ -705,18 +704,18 @@ Package rerunfilecheck Info: File `CV.out' has not changed.
 (rerunfilecheck)             Checksum: FDC3A9B7DE7681654BBF105F33B6BCA5;1922.
  ) 
 Here is how much of TeX's memory you used:
- 26582 strings out of 469515
- 504541 string characters out of 5470807
- 941695 words of memory out of 5000000
- 54664 multiletter control sequences out of 15000+600000
- 656566 words of font info for 147 fonts, out of 8000000 for 9000
+ 26607 strings out of 469515
+ 505283 string characters out of 5470807
+ 940749 words of memory out of 5000000
+ 54684 multiletter control sequences out of 15000+600000
+ 656853 words of font info for 148 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
- 129i,13n,136p,999b,465s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 129i,13n,136p,999b,467s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf-dist/fonts/type1/public/fontawesome5/FontAwesome5Brands-Regular.pfb></usr/share/texmf-dist/fonts/type1/public/fontawesome5/FontAwesome5Free-Regular.pfb></usr/share/texmf-dist/fonts/type1/public/fontawesome5/FontAwesome5Free-Solid.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texmf-dist/fonts/type1/public/cm-super/sfsi1095.pfb></usr/share/texmf-dist/fonts/type1/public/cm-super/sfsi1200.pfb></usr/share/texmf-dist/fonts/type1/public/cm-super/sfsi2074.pfb></usr/share/texmf-dist/fonts/type1/public/cm-super/sfso1095.pfb></usr/share/texmf-dist/fonts/type1/public/cm-super/sfso1200.pfb></usr/share/texmf-dist/fonts/type1/public/cm-super/sfss1095.pfb></usr/share/texmf-dist/fonts/type1/public/cm-super/sfss1200.pfb></usr/share/texmf-dist/fonts/type1/public/cm-super/sfss1440.pfb></usr/share/texmf-dist/fonts/type1/public/cm-super/sfss1728.pfb></usr/share/texmf-dist/fonts/type1/public/cm-super/sfss3583.pfb></usr/share/texmf-dist/fonts/type1/public/cm-super/sfsx1095.pfb></usr/share/texmf-dist/fonts/type1/public/cm-super/sfsx1200.pfb>
-Output written on CV.pdf (3 pages, 265378 bytes).
+Output written on CV.pdf (3 pages, 279095 bytes).
 PDF statistics:
- 200 PDF objects out of 1000 (max. 8388607)
- 153 compressed objects within 2 object streams
+ 205 PDF objects out of 1000 (max. 8388607)
+ 157 compressed objects within 2 object streams
  18 named destinations out of 1000 (max. 500000)
  49277 words of extra memory for PDF output out of 51595 (max. 10000000)
 

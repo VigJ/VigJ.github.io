@@ -1,7 +1,8 @@
 # Fdb version 4
-["pdflatex"] 1792351304.2511 "CV.tex" "CV.pdf" "CV" 1792351305.43161 0
+["pdflatex"] 1793564684.30746 "CV.tex" "CV.pdf" "CV" 1793564684.92901 0
   "/usr/share/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1775415801 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/share/texmf-dist/fonts/enc/dvips/fontawesome5/fa5brands0.enc" 1775415801 2920 d63721872b8c77041b88e51b8f7c291d ""
+  "/usr/share/texmf-dist/fonts/enc/dvips/fontawesome5/fa5brands1.enc" 1775415801 2608 3139db8e1f9371a4f87c0715d17fa217 ""
   "/usr/share/texmf-dist/fonts/enc/dvips/fontawesome5/fa5free0.enc" 1775415801 3083 a707712f77b073b3833e4b1334a30e99 ""
   "/usr/share/texmf-dist/fonts/enc/dvips/fontawesome5/fa5free1.enc" 1775415801 3042 0e2b14b9be7d01075a4c4591d5d1781b ""
   "/usr/share/texmf-dist/fonts/enc/dvips/fontawesome5/fa5free2.enc" 1775415801 2906 e48aa7c95dea478a2e011bcb4f7878c9 ""
@@ -46,6 +47,7 @@
   "/usr/share/texmf-dist/fonts/tfm/public/cm/cmsy6.tfm" 1775415801 1116 933a60c408fc0a863a92debe84b2d294 ""
   "/usr/share/texmf-dist/fonts/tfm/public/cm/cmsy8.tfm" 1775415801 1120 8b7d695260f3cff42e636090a8002094 ""
   "/usr/share/texmf-dist/fonts/tfm/public/fontawesome5/fa5brands0.tfm" 1775415801 1380 a61d7c2860b3f6d342213a6b9b229e9e ""
+  "/usr/share/texmf-dist/fonts/tfm/public/fontawesome5/fa5brands1.tfm" 1775415801 1140 0a3461c8ac1b92031890aa540c40b3b4 ""
   "/usr/share/texmf-dist/fonts/tfm/public/fontawesome5/fa5free0regular.tfm" 1775415801 1132 8aee78c25f591abde3c9ce09e694423f ""
   "/usr/share/texmf-dist/fonts/tfm/public/fontawesome5/fa5free1regular.tfm" 1775415801 1204 3c27bf26105e0c1f2d31dba92f1c652d ""
   "/usr/share/texmf-dist/fonts/tfm/public/fontawesome5/fa5free1solid.tfm" 1775415801 1316 1c2ee668ea88be9bd4f39690662cc344 ""
@@ -152,6 +154,7 @@
   "/usr/share/texmf-dist/tex/latex/fontawesome5/fontawesome5-mapping.def" 1775415801 107808 07e47606922c76b1824e149c54155c4c ""
   "/usr/share/texmf-dist/tex/latex/fontawesome5/fontawesome5.sty" 1775415801 8112 16dbb19fca3f2df864fea49874356f35 ""
   "/usr/share/texmf-dist/tex/latex/fontawesome5/ufontawesomebrands0.fd" 1775415801 1206 b35c804e364d46e802702be118632c48 ""
+  "/usr/share/texmf-dist/tex/latex/fontawesome5/ufontawesomebrands1.fd" 1775415801 1206 a6047d8ca39642274359fe431b3f4af5 ""
   "/usr/share/texmf-dist/tex/latex/fontawesome5/ufontawesomefree0.fd" 1775415801 980 f00df3fe21ca0934b441dacef142037f ""
   "/usr/share/texmf-dist/tex/latex/fontawesome5/ufontawesomefree1.fd" 1775415801 980 1b42613a5245ed252c04030af746d737 ""
   "/usr/share/texmf-dist/tex/latex/fontawesome5/ufontawesomefree2.fd" 1775415801 980 38ce61da47d1ba16e56a2e312b56a515 ""
@@ -217,9 +220,9 @@
   "/usr/share/texmf-dist/web2c/texmf.cnf" 1775415801 43569 fd570f2fa160877d211e859f687312ba ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1781112344 5385779 47c0c393a77fd4a098bacfd57d66b88a ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1781111882 2328187 ba13d33e10c7538b188872bbb4b21293 ""
-  "CV.aux" 1792351305.30283 1586 029aeea542b5362e29c429fe9df2b5f0 "pdflatex"
-  "CV.out" 1792351305.30412 1922 fdc3a9b7de7681654bbf105f33b6bca5 "pdflatex"
-  "CV.tex" 1792351302.24477 7486 c6496af91392b98ce879658ad40ab69f ""
+  "CV.aux" 1793564684.86643 1586 e495f0ab31a3521ddc3d0cb92b6a2629 "pdflatex"
+  "CV.out" 1793564684.86705 1922 fdc3a9b7de7681654bbf105f33b6bca5 "pdflatex"
+  "CV.tex" 1793564682.62066 7704 51c6496f8ed26ecc624abbd963ae00da ""
   (generated)
   "CV.aux"
   "CV.log"
