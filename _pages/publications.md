@@ -39,8 +39,27 @@ joint with
 <br>
    Mathematische Zeitschrift <strong>313</strong> (2026), no. 2, Paper No. 32. (27 pages)
 
+
 <hr style="border-color: rgba(255,255,255,0.12);">
-  <strong>(2026) Permanence Properties of Quasi-F-Singularities over Arbitrary Fields </strong> <a href="files/Vignesh_Thesis_FINAL.pdf"
+
+<strong>(2026) On $\mathbf{F}$-Pure thresholds and quasi-F-Purity of hypersurfaces</strong> <a href="https://arxiv.org/abs/2509.06211"
+   class="btn btn--ctp-peach"
+   style="text-decoration: none;"
+   target="_blank">
+ArXiv
+</a>
+<br>
+<em>
+joint with
+<a href="https://jjgarzella.github.io/" target="_blank" rel="noopener noreferrer">Jack J Garzella</a>
+</em>
+<br>
+Nagoya Mathematical Journal, To appear. (14 pages)
+
+
+
+<hr style="border-color: rgba(255,255,255,0.12);">
+  <strong>(2026) Permanence Properties of Quasi-$\mathbf{F}$-Singularities over Arbitrary Fields </strong> <a href="files/Vignesh_Thesis_FINAL.pdf"
    class="btn btn--ctp-blue"
    style="text-decoration: none;"
    target="_blank">
@@ -50,7 +69,7 @@ PhD Thesis, University of Illinois Chicago. (xvii + 187 pages)
 
 
 <hr style="border-color: rgba(255,255,255,0.12);">
-<strong>(2026) On quasi-F-purity of excellent rings </strong> <a href="https://arxiv.org/abs/2503.10778"
+<strong>(2026) On quasi-$\mathbf{F}$-purity of excellent rings </strong> <a href="https://arxiv.org/abs/2503.10778"
    class="btn btn--ctp-peach"
    style="text-decoration: none;"
    target="_blank">
@@ -79,22 +98,32 @@ Preprints
   backdrop-filter: blur(6px);
   -webkit-backdrop-filter: blur(6px);
 ">
-<strong>(2025) On F-Pure thresholds and quasi-F-Purity of hypersurfaces</strong>
-<a href="https://arxiv.org/abs/2509.06211"
+  <strong>(2026) Higher $\mathbf{F}$-singularities for cones </strong> 
+  <!-- <a href="https://arxiv.org/abs/ARXIV#####"
    class="btn btn--ctp-peach"
    style="text-decoration: none;"
    target="_blank">
 ArXiv
+</a> UNCOMMENT WHEN ARXIV IS READY-->
+<a href="files/2026_ConesDRAFT20261114_2.pdf"
+   class="btn btn--ctp-blue"
+   style="text-decoration: none;"
+   target="_blank">
+PDF (DRAFT!)
 </a>
-<br>
-<em>
+  <br>
+ <em>
 joint with
-<a href="https://jjgarzella.github.io/" target="_blank" rel="noopener noreferrer">Jack J Garzella</a>
+<a href="https://jjgarzella.github.io/" target="_blank" rel="noopener noreferrer">Jack J Garzella</a>,
+<a href="https://math.uchicago.edu/~iasonk/" target="_blank" rel="noopener noreferrer">Jason Kountouridis</a>,
+<a href="https://sites.google.com/umich.edu/kurama/home" target="_blank" rel="noopener noreferrer">Riku Kurama</a>, and
+<a href="https://sites.math.northwestern.edu/lro1793/index.html" target="_blank" rel="noopener noreferrer">Jakub Witaszek</a>
+
+
+
 </em>
-<br>
-Submitted.
-
-
+  <br>
+In Preparation. Draft is by no means final, but questions and comments are welcome!
 </div>
 
 Research Experiences
