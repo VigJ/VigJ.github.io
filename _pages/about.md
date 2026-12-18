@@ -9,16 +9,17 @@ I am a mathematician working in commutative algebra and algebraic geometry, spec
 
 I am currently a Visiting Assistant Professor at North Dakota State University, mentored by [Janet Page](https://sites.google.com/ndsu.edu/janet-page){:target="_blank" rel="noopener noreferrer"}. In 2026 I received my PhD in Mathematics from the University of Illinois Chicago (UIC), advised by [Kevin Tucker](https://sites.google.com/uic.edu/kftucker/){:target="_blank" rel="noopener noreferrer"}. Before this, I was a quantitative trader and researcher in the energy markets. Before that, I did my BS and MS in Math while racing [solar powered cars](https://www.solarcar.engin.umich.edu/){:target="_blank" rel="noopener noreferrer"} at the University of Michigan. <span style="background-color:#00274C; color:#FFCB05; padding:2px 6px; border-radius:4px;"> Go Blue!</span>  
 
+<b> I am on the academic job market. </b>
 
 
 
 
-
-<div style="height: 8rem;"></div>
+<div style="height: 6rem;"></div>
 <div style="
   background: rgba(255,255,255,0.06);
   border: 1px solid rgba(255,255,255,0.12);
   border-radius: 12px;
+  color: white;
   backdrop-filter: blur(6px);
   -webkit-backdrop-filter: blur(6px);
 ">
